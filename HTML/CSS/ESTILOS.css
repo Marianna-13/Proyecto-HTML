@@ -1,0 +1,48 @@
+body {
+    background-image: url("../../IMAGENES/fondo3.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    margin: 0;
+}
+
+.contenido {
+    max-width: 900px;
+    margin: 50px auto;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+}
+
+.contenido h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 800;
+    margin-bottom: 25px;
+    color: #d14b7a; 
+}
+
+.contenido p {
+    font-size: 1.1rem;
+    line-height: 1.6rem;
+    text-align: justify;
+    color: #333;
+}
+
+
+.forma {
+    max-width: 900px;
+    margin: 50px auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(3px);
+
+}
+
+
+.parte {
+    background: rgba(255, 255, 255, 0.75);
+    padding: 30px;
+}
